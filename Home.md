@@ -5,7 +5,7 @@ Welcome to the AIoT_HV wiki!
 この高圧電源ユニットは農作物防除の為の静電場スクリーン、シカやキタキツネなどの防除用の電気柵などを目的としています。
 本装置の制御電源は、CHIP-BUSまたは、既存の電気柵からの給電により制御部、通信部の電源として動作可能です。
 <table border="1">
-<caption>ｽﾀﾝﾘｰ・ｷｭｰﾌﾞﾘｯｸの作品</caption>
+<caption>仕様</caption>
 <tr><td>１９５３年</td><td>恐怖と欲望</td></tr>
 <tr><td>１９５６年</td><td>現金に体を張れ</td></tr>
 <tr><td>１９５７年</td><td>突撃</td></tr>

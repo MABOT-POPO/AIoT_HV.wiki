@@ -6,12 +6,12 @@ Welcome to the AIoT_HV wiki!
 本装置の制御電源は、CHIP-BUSまたは、既存の電気柵からの給電により制御部、通信部の電源として動作可能です。
 <table border="1">
 <caption>仕様</caption>
-<tr><td>出力電圧</td><td>400V〜4KV</td></tr>
-<tr><td>出力電流</td><td>5〜20mA</td></tr>
-<tr><td>電力</td><td>8W</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>出力電圧</td><td>400V〜4KV</td><td>　　　　　</td></tr>
+<tr><td>出力電流</td><td>5〜20mA</td><td>　　　　　</td></tr>
+<tr><td>電力</td><td>8W</td><td>　　　　　</td></tr>
+<tr><td></td><td></td><td>　　　　　</td></tr>
+<tr><td></td><td></td><td>　　　　　</td></tr>
+<tr><td></td><td></td><td>　　　　　</td></tr>
 </table>
 
 ***

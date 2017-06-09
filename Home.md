@@ -13,10 +13,11 @@ Welcome to the AIoT_HV wiki!
 <tr><td></td><td></td><td>　　　　　</td></tr>
 <tr><td></td><td></td><td>　　　　　</td></tr>
 </table>
-
+<figure>
+<legend>雨の日のカエル</legend>
+<img src="../images/kaeru.gif" alt="カエルのイラスト">
+</figure>
 ***
-
-
 2017年6月9日<BR>
 試作高圧電源部(Rev0.0.1)の公開<BR>
 <https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf>

@@ -7,7 +7,7 @@ Welcome to the AIoT_HV wiki!
 
 ***
 * 出力電圧<TAB>　400V〜4KV
-
+* 出力電流<TAB>  5〜20mA<TAB>出力電圧による
 ***
 
 2017年6月9日<BR>

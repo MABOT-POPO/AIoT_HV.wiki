@@ -1,4 +1,4 @@
-# ## ### ## Welcome to the AIoT_HV wiki!
+Welcome to the AIoT_HV wiki!
 
 農業向けIoT(AIoT)機器として、デジタル制御高圧電源ユニットで、WiSUN等で通信による、電源制御が可能、また運転状況などのデータをクラウドへアップロード可能となる予定です。
 

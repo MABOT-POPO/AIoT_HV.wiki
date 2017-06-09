@@ -4,22 +4,21 @@ Welcome to the AIoT_HV wiki!
 
 この高圧電源ユニットは農作物防除の為の静電場スクリーン、シカやキタキツネなどの防除用の電気柵などを目的としています。
 本装置の制御電源は、CHIP-BUSまたは、既存の電気柵からの給電により制御部、通信部の電源として動作可能です。
-<form method="post" action="example.cgi">
-
-<p>
-<select name="example3" size="5">
-<option value="サンプル1">選択肢のサンプル1</option>
-<option value="サンプル2">選択肢のサンプル2</option>
-<option value="サンプル3">選択肢のサンプル3</option>
-<option value="サンプル4">選択肢のサンプル4</option>
-<option value="サンプル5">選択肢のサンプル5</option>
-</select>
-</p>
-
-<p><input type="submit" value="送信する"></p>
-
-</form>
-
+<table border="1">
+<caption>ｽﾀﾝﾘｰ・ｷｭｰﾌﾞﾘｯｸの作品</caption>
+<tr><td>１９５３年</td><td>恐怖と欲望</td></tr>
+<tr><td>１９５６年</td><td>現金に体を張れ</td></tr>
+<tr><td>１９５７年</td><td>突撃</td></tr>
+<tr><td>１９６０年</td><td>スパルタカス</td></tr>
+<tr><td>１９６２年</td><td>ロリータ</td></tr>
+<tr><td>１９６４年</td><td>博士の異常な愛情</td></tr>
+<tr><td>１９６８年</td><td>２００１年宇宙の旅</td></tr>
+<tr><td>１９７１年</td><td>時計じかけのオレンジ</td></tr>
+<tr><td>１９７５年</td><td>バリー・リンドン</td></tr>
+<tr><td>１９８０年</td><td>シャイニング</td></tr>
+<tr><td>１９８７年</td><td>フルメタル・ジャケット</td></tr>
+<tr><td>１９９９年</td><td>アイズ・ワイド・シャット</td></tr>
+</table>
 
 ***
 * 出力電圧<TAB>　400V〜4KV

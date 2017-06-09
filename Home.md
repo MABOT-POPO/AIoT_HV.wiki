@@ -21,5 +21,5 @@ Welcome to the AIoT_HV wiki!
 <https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf>
 <BR>
 試作制御部(Rev0.0.1)の公開<BR>
-<https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf>
+<https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_CONT.pdf>
 ***

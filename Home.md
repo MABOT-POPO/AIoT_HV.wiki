@@ -5,6 +5,9 @@ Welcome to the AIoT_HV wiki!
 この高圧電源ユニットは農作物防除の為の静電場スクリーン、シカやキタキツネなどの防除用の電気柵などを目的としています。
 本装置の制御電源は、CHIP-BUSまたは、既存の電気柵からの給電により制御部、通信部の電源として動作可能です。
 
-2017年6月9日、試作回路(Rev0.0.1)の公開 <https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf>
+***
 
+2017年6月9日、
+　　試作高圧電源部(Rev0.0.1)の公開 <https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf>
+　　試作制御部(Rev0.0.1)の公開<https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf>
 ***

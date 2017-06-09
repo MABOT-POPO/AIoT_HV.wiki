@@ -17,6 +17,7 @@ Welcome to the AIoT_HV wiki!
 <legend>雨の日のカエル</legend>
 <img src="../images/kaeru.gif" alt="カエルのイラスト">
 </figure>
+
 ***
 2017年6月9日<BR>
 試作高圧電源部(Rev0.0.1)の公開<BR>

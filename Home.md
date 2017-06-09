@@ -6,7 +6,7 @@ Welcome to the AIoT_HV wiki!
 本装置の制御電源は、CHIP-BUSまたは、既存の電気柵からの給電により制御部、通信部の電源として動作可能です。
 <table border="1">
 <caption>仕様　　</caption>
-<tr><td>入力電圧</td><td>給電線(電気柵等)50V〜4KV</td><td>外部(ソーラーパネル、バッテリーetc)12V〜70V</td></tr>
+<tr><td>入力電圧</td><td>給電線(電気柵等)500V〜4KV</td><td>外部(ソーラーパネル、バッテリーetc)12V〜70V</td></tr>
 <tr><td>入力電流</td><td>1A max</td><td>　　　　　</td></tr>
 <tr><td>出力電圧</td><td>400V〜4KV</td><td>　　　　　</td></tr>
 <tr><td>出力電流</td><td>5〜20mA</td><td>　　　　　</td></tr>

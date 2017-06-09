@@ -26,5 +26,5 @@ Welcome to the AIoT_HV wiki!
 
 <figure>
 <legend>回路図</legend>
-<img src="../images/kaeru.gif" alt="カエルのイラスト">
+<img src="https://github.com/MABOT-POPO/AIoT_HV/blob/master/CHIP_eFence_POWR.pdf" alt="回路図">
 </figure>
